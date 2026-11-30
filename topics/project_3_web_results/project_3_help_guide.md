@@ -4,13 +4,13 @@
 
 ## 1. Getting Started
 
-The `project3_demo` website presents results from a fictional technology survey of 25 college students. Use the sample files as a starting point for presenting your own Project 02 data and findings.
+The [`project3_demo`](https://proflehman.github.io/cs111/topics/project_3_web_results/demo/index.html) website presents results from a fictional technology survey of 25 college students. Use the sample files as a starting point for presenting your own Project 02 data and findings.
 
 **Make the website your own!** Experiment with HTML, CSS, and Chart.js. Customize the appearance and select chart types that best communicate your results.
 
-**Sample website and source files (including ZIP):** See the links posted in Moodle.
+**Sample website and source files (including ZIP):** See files posted on GitHub.(https://github.com/ProfLehman/cs111/tree/main/topics/project_3_web_results/demo)
 
-- Download the ZIP file and extract all six files into a project folder.
+- Download the ZIP file and extract all six files into a project folder or you can download individually.
 - Open `index.html` in your web browser.
 - Use a text or code editor to modify the files.
 - Save changes and refresh the browser frequently.
