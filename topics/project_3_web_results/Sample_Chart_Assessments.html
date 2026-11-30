@@ -1,0 +1,76 @@
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<h2>Grade Distribution by Assessment</h2>
+
+<canvas id="gradeDistributionChart" width="900" height="420"></canvas>
+
+<script>
+new Chart(document.getElementById('gradeDistributionChart'), {
+    type: 'bar',
+    data: {
+        labels: ['CC-01', 'CC-02', 'CC-03', 'CC-04', 'CC-05', 'CC-06', 'PY-01', 'PY-02', 'PY-03'],
+        datasets: [
+            {
+                label: 'F',
+                data: [0, 0, 0, 2, 0, 1, 5, 6, 5],
+                backgroundColor: '#d62728'
+            },
+            {
+                label: 'D',
+                data: [0, 1, 1, 1, 1, 0, 0, 2, 2],
+                backgroundColor: '#ff7f0e'
+            },
+            {
+                label: 'C',
+                data: [1, 4, 2, 2, 0, 2, 2, 2, 1],
+                backgroundColor: '#f1c40f'
+            },
+            {
+                label: 'B',
+                data: [3, 1, 6, 1, 2, 7, 2, 3, 7],
+                backgroundColor: '#8bc34a'
+            },
+            {
+                label: 'A',
+                data: [18, 16, 13, 16, 19, 12, 13, 9, 7],
+                backgroundColor: '#2e7d32'
+            }
+        ]
+    },
+    options: {
+        responsive: false,
+        plugins: {
+            title: {
+                display: true,
+                text: 'Grade Distribution by Assessment'
+            },
+            legend: {
+                display: true,
+                position: 'right',
+                reverse: true
+            }
+        },
+        scales: {
+            x: {
+                stacked: true,
+                title: {
+                    display: true,
+                    text: 'Assessment'
+                }
+            },
+            y: {
+                stacked: true,
+                beginAtZero: true,
+                max: 22,
+                ticks: {
+                    stepSize: 2
+                },
+                title: {
+                    display: true,
+                    text: 'Number of Students'
+                }
+            }
+        }
+    }
+});
+</script>
