@@ -143,8 +143,8 @@ Your website URL should look similar to:
 - [W3Schools – HTML Tutorial](https://www.w3schools.com/html/)
 - [W3Schools – CSS Tutorial](https://www.w3schools.com/css/)
 - [Chart.js Documentation](https://www.chartjs.org/docs/)
-- [GitHub Pages Quickstart](https://docs.github.com/en/pages/quickstart)
 
-**AI Tools:** You may use AI to assist with modifying and debugging code, but you must understand and be able to explain your submitted work.
+
+**AI Tools:** You may use AI to assist with creating, modifying, and debugging code, but you must understand and be able to explain your submitted work.
 
 -- end --
