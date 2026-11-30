@@ -22,30 +22,14 @@
     <h2>Survey Charts</h2>
     <p>These three charts summarize the fictional survey results. The chart values are entered manually in the JavaScript code.</p>
 
+    <!-- Load the Chart.js library before creating any charts. -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
     <h3>Computer Platform</h3>
     <p>Mac versus Windows: number of students.</p>
 
     <canvas width="500" height="240" id="computerChart" role="img" aria-label="Mac versus Windows: number of students.">Mac versus Windows: number of students.</canvas>
 
-
-
-    <h3>Phone Platform</h3>
-    <p>iPhone versus Android: number of students.</p>
-
-    <canvas width="500" height="240" id="phoneChart" role="img" aria-label="iPhone versus Android: number of students.">iPhone versus Android: number of students.</canvas>
-
-
-
-    <h3>Weekly Computer Use by Major</h3>
-    <p>Average hours per week for each major category.</p>
-
-    <canvas width="500" height="240" id="hoursChart" role="img" aria-label="Average hours per week for each major category.">Average hours per week for each major category.</canvas>
-
-
-    <hr>
-    <p>Sample project using fictional data.</p>
-    <!-- Load the Chart.js library before creating any charts. -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script>
         // Chart 1: Bar chart. Replace labels and values with your Excel results.
         new Chart(document.getElementById('computerChart'), {
@@ -68,7 +52,14 @@
                 scales: { y: { beginAtZero: true, ticks: { precision: 0 }, title: { display: true, text: 'Number of Students' } } }
             }
         });
+    </script>
 
+    <h3>Phone Platform</h3>
+    <p>iPhone versus Android: number of students.</p>
+
+    <canvas width="500" height="240" id="phoneChart" role="img" aria-label="iPhone versus Android: number of students.">iPhone versus Android: number of students.</canvas>
+
+    <script>
         // Chart 2: Pie chart. Labels and data must be in the same order.
         new Chart(document.getElementById('phoneChart'), {
             type: 'pie',
@@ -89,7 +80,14 @@
                 }
             }
         });
+    </script>
 
+    <h3>Weekly Computer Use by Major</h3>
+    <p>Average hours per week for each major category.</p>
+
+    <canvas width="500" height="240" id="hoursChart" role="img" aria-label="Average hours per week for each major category.">Average hours per week for each major category.</canvas>
+
+    <script>
         // Chart 3: Bar chart using averages calculated from the dataset.
         new Chart(document.getElementById('hoursChart'), {
             type: 'bar',
@@ -112,5 +110,8 @@
             }
         });
     </script>
+
+    <hr>
+    <p>Sample project using fictional data.</p>
 </body>
 </html>
