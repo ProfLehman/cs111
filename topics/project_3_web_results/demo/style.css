@@ -1,0 +1,42 @@
+/* This stylesheet is used by all four web pages. */
+/* Change the colors, font sizes, and spacing to customize your site. */
+body {
+    background-color: #f4f6f8;
+    color: #243447;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 30px;
+    line-height: 1.5;
+}
+
+h1 {
+    color: #243f58;
+    text-align: center;
+}
+
+h2 {
+    color: #243f58;
+    border-bottom: 1px solid #ccd6df;
+}
+
+h3 {
+    color: #243f58;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+a {
+    color: #175b92;
+}
+
+/* Keep charts within the page on smaller screens. */
+canvas {
+    max-width: 100%;
+    height: auto !important;
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charts | Student Technology Survey</title>
+    <!-- This same stylesheet is used by all four pages. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Student Technology Survey</h1>
+    <p>CS 111 – Project 03 Demonstration</p>
+    <!-- Keep this navigation menu on every page. -->
+    <p>
+        <a href="index.html">Home</a> |
+        <a href="analysis.html">Data and Analysis</a> |
+        <a href="charts.html">Charts</a> |
+        <a href="results.html">Results and Conclusions</a>
+    </p>
+    <hr>
+
+    <h2>Survey Charts</h2>
+    <p>These three charts summarize the fictional survey results. The chart values are entered manually in the JavaScript code.</p>
+
+    <h3>Computer Platform</h3>
+    <p>Mac versus Windows: number of students.</p>
+
+    <canvas width="500" height="240" id="computerChart" role="img" aria-label="Mac versus Windows: number of students.">Mac versus Windows: number of students.</canvas>
+
+
+
+    <h3>Phone Platform</h3>
+    <p>iPhone versus Android: number of students.</p>
+
+    <canvas width="500" height="240" id="phoneChart" role="img" aria-label="iPhone versus Android: number of students.">iPhone versus Android: number of students.</canvas>
+
+
+
+    <h3>Weekly Computer Use by Major</h3>
+    <p>Average hours per week for each major category.</p>
+
+    <canvas width="500" height="240" id="hoursChart" role="img" aria-label="Average hours per week for each major category.">Average hours per week for each major category.</canvas>
+
+
+    <hr>
+    <p>Sample project using fictional data.</p>
+    <!-- Load the Chart.js library before creating any charts. -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        // Chart 1: Bar chart. Replace labels and values with your Excel results.
+        new Chart(document.getElementById('computerChart'), {
+            type: 'bar',
+            data: {
+                labels: ['Mac', 'Windows'],
+                datasets: [{
+                    label: 'Number of Students',
+                    data: [10, 15],
+                    backgroundColor: ['#3276a8', '#e39842']
+                }]
+            },
+            options: {
+                // Use the width and height specified in the canvas tag.
+                responsive: false,
+                plugins: {
+                    title: { display: true, text: 'Primary Computer Platform' },
+                    legend: { display: false }
+                },
+                scales: { y: { beginAtZero: true, ticks: { precision: 0 }, title: { display: true, text: 'Number of Students' } } }
+            }
+        });
+
+        // Chart 2: Pie chart. Labels and data must be in the same order.
+        new Chart(document.getElementById('phoneChart'), {
+            type: 'pie',
+            data: {
+                labels: ['iPhone', 'Android'],
+                datasets: [{
+                    label: 'Number of Students',
+                    data: [16, 9],
+                    backgroundColor: ['#3276a8', '#e39842']
+                }]
+            },
+            options: {
+                // Use the width and height specified in the canvas tag.
+                responsive: false,
+                plugins: {
+                    title: { display: true, text: 'Primary Phone Platform' },
+                    legend: { position: 'bottom' }
+                }
+            }
+        });
+
+        // Chart 3: Bar chart using averages calculated from the dataset.
+        new Chart(document.getElementById('hoursChart'), {
+            type: 'bar',
+            data: {
+                labels: ["Computer Science", "Business", "Education", "Other"],
+                datasets: [{
+                    label: 'Average Hours per Week',
+                    data: [30, 20, 16, 22],
+                    backgroundColor: '#3276a8'
+                }]
+            },
+            options: {
+                // Use the width and height specified in the canvas tag.
+                responsive: false,
+                plugins: {
+                    title: { display: true, text: 'Average Weekly Computer Hours by Major' },
+                    legend: { display: false }
+                },
+                scales: { y: { beginAtZero: true, title: { display: true, text: 'Hours per Week' } } }
+            }
+        });
+    </script>
+</body>
+</html>

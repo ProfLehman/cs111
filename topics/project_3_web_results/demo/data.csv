@@ -1,0 +1,26 @@
+Major,Computer Platform,Phone Platform,Weekly Computer Hours
+Computer Science,Windows,Android,32
+Computer Science,Windows,iPhone,28
+Computer Science,Mac,iPhone,30
+Computer Science,Windows,Android,35
+Computer Science,Windows,iPhone,25
+Computer Science,Mac,iPhone,30
+Computer Science,Windows,Android,30
+Business,Windows,iPhone,18
+Business,Mac,iPhone,20
+Business,Windows,Android,22
+Business,Mac,iPhone,16
+Business,Windows,iPhone,24
+Business,Windows,Android,20
+Education,Mac,iPhone,15
+Education,Windows,iPhone,18
+Education,Mac,Android,12
+Education,Windows,iPhone,20
+Education,Mac,iPhone,15
+Education,Windows,Android,16
+Other,Mac,iPhone,22
+Other,Windows,Android,26
+Other,Mac,iPhone,18
+Other,Windows,iPhone,24
+Other,Mac,Android,20
+Other,Windows,iPhone,22
