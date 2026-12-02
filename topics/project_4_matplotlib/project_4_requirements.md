@@ -84,9 +84,11 @@ You may organize your program differently if needed, but your code should be eas
 
 **Sample Project 04 – Python Data Analysis and Visualization (`project04.py`)**
 
-The sample program [project_4.py](project_4.py) demonstrates how to read a CSV file containing survey responses, store data in parallel lists, calculate statistics, and generate three charts using Matplotlib.
+The sample program [project_4.py](project_4.py) demonstrates how to read a CSV file containing survey responses, store data in parallel lists, calculate statistics, and generate three charts using Matplotlib. [project_4_stacked_bar.py](project_4_stacked_bar.py) provides a second example that creates a stacked bar graph.  
 
-You may use the sample program as a starting point, modifying the code to work with your own CSV file, survey questions, and charts.
+You may use the sample program as a starting point, modifying the code to work with your own CSV file, survey questions, and charts. You may also use AI to help generate and fine-tune your graphs.
+
+See [Project 4 notes covered in class](matplotlib_project_4_guide.md)
 
 Resources:
 
