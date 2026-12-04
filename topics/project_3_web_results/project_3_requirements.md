@@ -4,7 +4,7 @@
 
 **75 Points**
 
-**Due: Tuesday, November 24th (day before Thanksgiving Break)**
+**Due: Tuesday, November 24th (day before Thanksgiving Break) - Extended: Friday, December 4th**
 
 ## Overview
 
